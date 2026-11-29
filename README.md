@@ -1,25 +1,16 @@
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+IT Helpdesk Ticket Tracker
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+A React and TypeScript web app to log and track IT support tickets, built to practise ITSM concepts.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Features
+Create tickets with category, impact and urgency
+Priority (P1-P4) calculated from the ITIL impact x urgency matrix
+SLA due times (P1 4h, P2 8h, P3 24h, P4 72h) with SLA breach alerts
+Status workflow: New, In Progress, On Hold, Resolved, Closed
+Resolution notes required before resolving or closing a ticket
+Work notes, assignment groups, search and filters
+Dashboard with counts by priority and status
+Data saved in the browser (localStorage)
+Run locally
+
+npm install npm run dev
